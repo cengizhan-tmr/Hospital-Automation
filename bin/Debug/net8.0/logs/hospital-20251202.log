@@ -1,0 +1,38 @@
+2025-12-02 23:29:15.380 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:30:05.008 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:30:09.588 +03:00 [WRN] Failed to determine the https port for redirect.
+[2025-12-02 23:30:20.779] [INFO] Appointment cancelled: id=30, reason='İptal edildi', result=1.
+2025-12-02 23:30:20.780 +03:00 [INF] Action Appointment/Cancel (POST) executed by resepsiyon.ali -> Completed (StatusCode: 200)
+2025-12-02 23:32:10.160 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:32:10.271 +03:00 [INF] Now listening on: http://localhost:5175
+2025-12-02 23:32:10.271 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:32:10.272 +03:00 [INF] Hosting environment: Development
+2025-12-02 23:32:10.272 +03:00 [INF] Content root path: /Users/cengizhan/Desktop/HospitalAutomation.Web
+2025-12-02 23:32:15.286 +03:00 [INF] Application is shutting down...
+2025-12-02 23:32:16.644 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:32:16.756 +03:00 [INF] Now listening on: http://localhost:5175
+2025-12-02 23:32:16.757 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:32:16.757 +03:00 [INF] Hosting environment: Development
+2025-12-02 23:32:16.757 +03:00 [INF] Content root path: /Users/cengizhan/Desktop/HospitalAutomation.Web
+2025-12-02 23:32:30.733 +03:00 [INF] Application is shutting down...
+2025-12-02 23:32:35.140 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:32:35.251 +03:00 [INF] Now listening on: http://localhost:5175
+2025-12-02 23:32:35.252 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:32:35.252 +03:00 [INF] Hosting environment: Development
+2025-12-02 23:32:35.252 +03:00 [INF] Content root path: /Users/cengizhan/Desktop/HospitalAutomation.Web
+2025-12-02 23:32:37.452 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-12-02 23:33:33.173 +03:00 [INF] Application is shutting down...
+2025-12-02 23:33:39.332 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:33:39.441 +03:00 [INF] Now listening on: http://localhost:5175
+2025-12-02 23:33:39.442 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:33:39.442 +03:00 [INF] Hosting environment: Development
+2025-12-02 23:33:39.442 +03:00 [INF] Content root path: /Users/cengizhan/Desktop/HospitalAutomation.Web
+2025-12-02 23:33:42.223 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-12-02 23:34:20.088 +03:00 [INF] Application is shutting down...
+2025-12-02 23:34:57.069 +03:00 [INF] Database initialized and seeded successfully.
+2025-12-02 23:34:57.190 +03:00 [INF] Now listening on: http://localhost:5175
+2025-12-02 23:34:57.191 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:34:57.191 +03:00 [INF] Hosting environment: Development
+2025-12-02 23:34:57.191 +03:00 [INF] Content root path: /Users/cengizhan/Desktop/HospitalAutomation.Web
+2025-12-02 23:34:58.614 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-12-02 23:36:07.246 +03:00 [INF] Application is shutting down...
